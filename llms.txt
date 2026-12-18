@@ -109,6 +109,10 @@
 - ОСАГО в Москве: /moscow.html
 
 - ОСАГО в Санкт-Петербурге: /spb.html
+- ОСАГО в Самаре: /samara.html
+- ОСАГО в Саратове: /saratov.html
+- ОСАГО в Ульяновске: /ulyanovsk.html
+- ОСАГО в Тюмени: /tyumen.html
 
 - Политика конфиденциальности: /privacy.html (noindex)
 
