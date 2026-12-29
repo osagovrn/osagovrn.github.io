@@ -31,5 +31,6 @@ Allow: /
 
 Sitemap: https://yvwvy.ru/sitemap.xml
 Sitemap: https://yvwvy.ru/sitemap.txt
+Sitemap: https://yvwvy.ru/costlens/sitemap.xml
 
 # Краткое описание сайта для LLM: /llms.txt
